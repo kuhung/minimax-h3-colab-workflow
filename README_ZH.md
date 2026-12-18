@@ -4,7 +4,7 @@
 
 **在单张 Google Colab L4（24GB）上用开源量化权重跑通 MiniMax H3（有声视频）与 MiniMax-H3-Image（文生图 / 指令修图）：每分钟视频仅约 $0.10（200 CU 可出约 167–193 分钟），比主流商业 API 便宜 46–330 倍。**
 
-[English](README.md) | [中文](README_ZH.md) | [大模型算力成本对照（TrakToken）](https://www.traktoken.com) | [作者博客](https://kuhung.me)
+[English](README.md) | [中文](README_ZH.md) | [大模型算力成本对照（TrakToken）](https://www.traktoken.com/?utm_source=minimax-h3) | [作者博客](https://kuhung.me/?utm_source=minimax-h3)
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kuhung/minimax-h3-colab-workflow/blob/main/notebooks/v2.0_minimax_h3_l4_production_mp4.ipynb)
 [![License: MIT](https://img.shields.io/badge/Code%20License-MIT-blue.svg)](LICENSE)

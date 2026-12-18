@@ -4,7 +4,7 @@
 
 **Run MiniMax H3 (Video + 32kHz Stereo Audio) & MiniMax-H3-Image on a single Google Colab L4 (24GB) — ~$0.10/min of video (~167–193 min per 200 CU), 46×–330× cheaper than commercial APIs.**
 
-[English](README.md) | [中文](README_ZH.md) | [LLM Cost Tracker (TrakToken)](https://www.traktoken.com) | [Author Notes](https://kuhung.me)
+[English](README.md) | [中文](README_ZH.md) | [LLM Cost Tracker (TrakToken)](https://www.traktoken.com/?utm_source=minimax-h3) | [Author Notes](https://kuhung.me/?utm_source=minimax-h3)
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kuhung/minimax-h3-colab-workflow/blob/main/notebooks/v2.0_minimax_h3_l4_production_mp4.ipynb)
 [![License: MIT](https://img.shields.io/badge/Code%20License-MIT-blue.svg)](LICENSE)
